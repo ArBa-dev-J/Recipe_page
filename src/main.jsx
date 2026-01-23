@@ -8,7 +8,7 @@ createRoot(document.getElementById('root')).render(
   <BrowserRouter>
     <StrictMode>
       <Routes>
-      <Route path='Home' element={<App/>}/>
+      <Route path='/' element={<App/>}/>
       </Routes>
     </StrictMode>
   </BrowserRouter>,
