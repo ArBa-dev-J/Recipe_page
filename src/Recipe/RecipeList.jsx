@@ -9,7 +9,7 @@ function RecipeList() {
                 <div className="flex justify-between overflow-scroll pl-5">
                     <RecipePage />
                 </div>
-                <h1 className="p-10 font-bold text-[2rem]">Vegie Options</h1>
+                <h1 className="p-10 font-bold text-[2rem]">Veggie Options</h1>
                 <div className="flex justify-between overflow-scroll pl-5">
                     <RecipePage />
                 </div>
