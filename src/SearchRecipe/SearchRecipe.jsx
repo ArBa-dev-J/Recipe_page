@@ -1,3 +1,5 @@
+
+
 function SearchRecipe() {
   return (
     <>
@@ -6,7 +8,7 @@ function SearchRecipe() {
           <input
             type="text"
             placeholder="Search for food..."
-            className="border rounded-[5px] text-amber-50 bg-gradient-to-r from-zinc-500 to-gray-900 pr-40 pl-2 pb-1 pt-1"
+            className="border  rounded-[5px] text-center text-amber-50 bg-gradient-to-r from-zinc-500 to-gray-900 pr-20 pl-20  pb-1 pt-1"
           />
         </form>
       </section>
