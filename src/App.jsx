@@ -1,13 +1,13 @@
 import Header from "./Header/Header";
 import SearchRecipe from "./SearchRecipe/SearchRecipe";
-import RecipePage from "./Recipe/RecipeTable";
+import RecipeList from "./Recipe/RecipeList";
 
 function App() {
   return (
     <>
       <Header />
       <SearchRecipe />
-      <RecipePage />
+      <RecipeList />
     </>
   );
 }
