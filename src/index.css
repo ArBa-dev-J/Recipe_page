@@ -1,5 +1,5 @@
 @import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Birthstone&display=swap");
 @theme {
-  --font-display: "Birthstone", cursive;
+  --font-display: 'Birthstone', cursive;
 }
