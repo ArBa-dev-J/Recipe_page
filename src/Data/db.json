@@ -30,6 +30,16 @@
       ],
       "recipe": "Steak",
       "id": 4
+    },
+    {
+      "title": "salad with cheese",
+      "img": "https://cdn.pixabay.com/photo/2021/01/10/04/37/salad-5904093_1280.jpg",
+      "isVegetarian": true,
+      "type": [
+        "italian"
+      ],
+      "recipe": "nothing",
+      "id": 5
     }
   ]
 }

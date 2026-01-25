@@ -1,7 +1,6 @@
 import { useForm } from "react-hook-form";
 import x from "../assets/letter-x.png";
 
-
 function RecipeAddForm({ clickClose, fetchData }) {
     // REGISTER DATA 
     const {
@@ -58,7 +57,7 @@ return (
                 <div className="flex flex-col items-center">
                     <label className="text-white block text-center">Is this recipe vegetarian</label>
                     <div>
-                        <input type="checkbox"  {...register("isVegetarian")} value={true} />
+                        <input type="checkbox"  {...register("isVegetarian")}/>
                         <label className="text-white"> Yes</label>
                     </div>
                 </div>
