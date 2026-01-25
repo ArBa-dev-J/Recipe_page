@@ -20,6 +20,16 @@
       "img": "https://cdn.pixabay.com/photo/2015/09/29/11/30/wok-963754_1280.jpg",
       "isVegetarian": true,
       "recipet": "Heat oil in a wok over high heat. Add garlic and ginger, then toss in sliced bell peppers, broccoli, carrots, and snap peas. Stir-fry for 5–7 minutes. Add soy sauce and sesame oil, cook for another minute, and serve over steamed rice or noodles."
+    },
+    {
+      "title": "Steak",
+      "img": "https://cdn.pixabay.com/photo/2018/02/08/15/02/meat-3139641_960_720.jpg",
+      "isVegetarian": false,
+      "type": [
+        "american"
+      ],
+      "recipe": "Steak",
+      "id": 4
     }
   ]
 }

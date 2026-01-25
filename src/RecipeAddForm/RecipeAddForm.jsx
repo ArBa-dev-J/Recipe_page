@@ -50,7 +50,10 @@ return (
                 </div>
                 <div>
                     <label className="text-white block text-center">Image Url</label>
-                    <input type="text"  {...register("img")} className="bg-white" />
+                    <input type="text"  {...register("img", {required: true})} className="bg-white" />
+                {errors.img && (
+                        <span className="text-red-700 block text-center">Img url required</span>
+                    )}
                 </div>
                 <div className="flex flex-col items-center">
                     <label className="text-white block text-center">Is this recipe vegetarian</label>
