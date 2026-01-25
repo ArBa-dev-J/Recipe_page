@@ -1,25 +1,25 @@
 {
-    "recipes": [
-        {
-            "id": 1,
-            "title": "Classic Margherita Pizza",
-            "img": "https://cdn.pixabay.com/photo/2023/10/12/00/45/ai-generated-8309695_1280.jpg",
-            "isVegetarian": true,
-            "recipet": "Preheat oven to 475°F (245°C). Roll out pizza dough and place on a baking tray. Spread tomato sauce evenly, add fresh mozzarella slices, and bake for 10–12 minutes until crust is golden. Remove from oven, top with fresh basil leaves, drizzle with olive oil, and serve hot."
-        },
-        {
-            "id": 2,
-            "title": "Creamy Chicken Alfredo",
-            "img": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9",
-            "isVegetarian": false,
-            "recipet": "Cook fettuccine pasta according to package instructions. In a pan, sauté garlic in butter, add heavy cream, and simmer. Stir in grated parmesan until smooth. Add grilled chicken slices, season with salt and pepper, then toss with cooked pasta. Garnish with parsley before serving."
-        },
-        {
-            "id": 3,
-            "title": "Vegetable Stir Fry",
-            "img": "https://cdn.pixabay.com/photo/2015/09/29/11/30/wok-963754_1280.jpg",
-            "isVegetarian": true,
-            "recipet": "Heat oil in a wok over high heat. Add garlic and ginger, then toss in sliced bell peppers, broccoli, carrots, and snap peas. Stir-fry for 5–7 minutes. Add soy sauce and sesame oil, cook for another minute, and serve over steamed rice or noodles."
-        }
-    ]
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Classic Margherita Pizza",
+      "img": "https://cdn.pixabay.com/photo/2023/10/12/00/45/ai-generated-8309695_1280.jpg",
+      "isVegetarian": true,
+      "recipet": "Preheat oven to 475°F (245°C). Roll out pizza dough and place on a baking tray. Spread tomato sauce evenly, add fresh mozzarella slices, and bake for 10–12 minutes until crust is golden. Remove from oven, top with fresh basil leaves, drizzle with olive oil, and serve hot."
+    },
+    {
+      "id": 2,
+      "title": "Creamy Chicken Alfredo",
+      "img": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9",
+      "isVegetarian": false,
+      "recipet": "Cook fettuccine pasta according to package instructions. In a pan, sauté garlic in butter, add heavy cream, and simmer. Stir in grated parmesan until smooth. Add grilled chicken slices, season with salt and pepper, then toss with cooked pasta. Garnish with parsley before serving."
+    },
+    {
+      "id": 3,
+      "title": "Vegetable Stir Fry",
+      "img": "https://cdn.pixabay.com/photo/2015/09/29/11/30/wok-963754_1280.jpg",
+      "isVegetarian": true,
+      "recipet": "Heat oil in a wok over high heat. Add garlic and ginger, then toss in sliced bell peppers, broccoli, carrots, and snap peas. Stir-fry for 5–7 minutes. Add soy sauce and sesame oil, cook for another minute, and serve over steamed rice or noodles."
+    }
+  ]
 }
