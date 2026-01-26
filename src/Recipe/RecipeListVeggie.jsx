@@ -3,7 +3,7 @@ import { useState } from "react";
 import AskForDeleteV from "../AskForDelete/AskDorDeleteV";
 
 
-function RecipePageVeggie({ vFilter }) {
+function RecipePageVeggie({ vFilter, fetchData }) {
     // For closing and opening delete form
     const [isOpen, setIsOpen] = useState(false);
 

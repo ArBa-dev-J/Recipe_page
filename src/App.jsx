@@ -29,7 +29,7 @@ function App() {
       <Header fetchData={fetchData}/>
       <SearchRecipe />
       <div className="text-center pt-10 text-red-600 font-bold">{error}</div>
-      <RecipeList recipe={recipe}  />
+      <RecipeList recipe={recipe} fetchData={fetchData}  />
     </>
   );
 }
