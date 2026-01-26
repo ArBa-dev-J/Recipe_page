@@ -15,6 +15,31 @@ function RecipePageVeggie({ vFilter, fetchData }) {
         setIsOpen(false);
     }
 
+    //DELETE RECIPE
+
+    const deleteDataV = async (id) => {
+        try {
+            const requestOptions = {
+                method: "DELETE",
+            };
+
+            const response = await fetch(
+                "http://localhost:3000/recipes/" + id,
+                requestOptions,
+            );
+            if (response.ok) {
+                console.log("data deleted");
+                clickCloseV();
+                fetchData();
+            } else {
+                throw new Error("Error");
+            }
+        } catch (error) {
+            alert(error.message);
+        }
+    };
+
+
     return (
         <>
             <div className="bg-no-repeat bg-cover bg-center rounded-[10px]  min-w-[378px] h-[200px] break-all pl-5 pr-5" style={{ backgroundImage: `url(${vFilter.img})` }}>
@@ -25,7 +50,7 @@ function RecipePageVeggie({ vFilter, fetchData }) {
                     <button type="button" onClick={clickOpenV} className="bg-black p-2 rounded-[5px]"><img src={greyX} alt="x" /></button>
                 </div>
             </div>
-            {isOpen ? <AskForDeleteV clickCloseV={clickCloseV}/> : null}
+            {isOpen ? <AskForDeleteV clickCloseV={clickCloseV} deleteDataV={() => deleteDataV(vFilter.id)} /> : null}
         </>
     );
 }
