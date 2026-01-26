@@ -1,7 +1,18 @@
 import greyX from "../assets/x-button.png";
+import AskForDelete from "../AskForDelete/AskForDelete";
+import { useState } from "react";
 
 function RecipePage({ recipe }) {
+    // For closing and opening delete form
+    const [isOpen, setIsOpen] = useState(false);
 
+    const clickOpen = () => {
+        setIsOpen(true);
+    }
+
+    const clickClose = () => {
+        setIsOpen(false);
+    }
 
     return (
         <>
@@ -10,9 +21,10 @@ function RecipePage({ recipe }) {
                     <p className="text-white font-bold text-[1.5rem]">{recipe.title}</p>
                 </div>
                 <div className="text-right pr-2 relative bottom-5">
-                <button type="button" className="bg-black p-2 rounded-[5px]"><img src={greyX} alt="x" /></button>
+                    <button type="button" onClick={clickOpen} className="bg-black p-2 rounded-[5px]"><img src={greyX} alt="x" /></button>
                 </div>
             </div>
+            {isOpen? <AskForDelete clickClose={clickClose}/>: null}
         </>
     );
 }

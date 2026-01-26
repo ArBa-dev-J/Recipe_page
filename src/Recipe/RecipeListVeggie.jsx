@@ -1,6 +1,20 @@
 import greyX from "../assets/x-button.png";
+import { useState } from "react";
+import AskForDeleteV from "../AskForDelete/AskDorDeleteV";
+
 
 function RecipePageVeggie({ vFilter }) {
+    // For closing and opening delete form
+    const [isOpen, setIsOpen] = useState(false);
+
+    const clickOpenV = () => {
+        setIsOpen(true);
+    }
+
+    const clickCloseV = () => {
+        setIsOpen(false);
+    }
+
     return (
         <>
             <div className="bg-no-repeat bg-cover bg-center rounded-[10px]  min-w-[378px] h-[200px] break-all pl-5 pr-5" style={{ backgroundImage: `url(${vFilter.img})` }}>
@@ -8,9 +22,10 @@ function RecipePageVeggie({ vFilter }) {
                     <p className="text-white font-bold text-[1.5rem]">{vFilter.title}</p>
                 </div>
                 <div className="text-right pr-2 relative bottom-5">
-                    <button type="button" className="bg-black p-2 rounded-[5px]"><img src={greyX} alt="x" /></button>
+                    <button type="button" onClick={clickOpenV} className="bg-black p-2 rounded-[5px]"><img src={greyX} alt="x" /></button>
                 </div>
             </div>
+            {isOpen ? <AskForDeleteV clickCloseV={clickCloseV}/> : null}
         </>
     );
 }
